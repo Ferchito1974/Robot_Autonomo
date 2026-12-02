@@ -1,0 +1,82 @@
+{
+  "duration_s": 17.152,
+  "paused_s": 6.4,
+  "wheel1_err_rms_rpm": 43.7384312652645,
+  "wheel2_err_rms_rpm": 28.149373115791807,
+  "wheel3_err_rms_rpm": 32.30246287384661,
+  "pwm_saturated_pct": 0.5427408412483039,
+  "e_th_rms_deg": 9.633811577481447,
+  "e_th_max_deg": 28.186756372012358,
+  "e_th_final_deg": -1.1667297466549011,
+  "e_th_gyro_final_deg": 0.6757800000000397,
+  "v_err_rms": 0.3045127784024117,
+  "w_err_rms": 0.6442915275491597,
+  "path_dev_rms_m": 0.0038255864442774627,
+  "path_dev_max_m": 0.007530360890027642,
+  "final_x": -0.0018833581608494422,
+  "final_y": -0.001662749260814193,
+  "final_x_ideal": -6.491870671419852e-05,
+  "final_y_ideal": -0.0011420819388846843,
+  "final_pos_err_m": 0.0018915116992714925,
+  "final_th_deg": 1.1667297466549122,
+  "final_th_ref_deg": 0.0,
+  "final_th_enc_deg": 185.41768273450896,
+  "final_th_gyro_deg": -0.6757800000000307,
+  "final_th_bno_deg": -0.5999999999999943,
+  "distance_m": 2.435580841123765,
+  "run_id": "square_omni_P_20261202_033417",
+  "kind": "square",
+  "params": {
+    "v": 0.45,
+    "side": 0.6,
+    "w_turn": 2.0
+  },
+  "head": "P",
+  "head_gains": {
+    "kp": 3.0,
+    "ki": 0.0,
+    "kd": 0.0
+  },
+  "head_ff": true,
+  "dist": false,
+  "mode": "omni",
+  "recover": true,
+  "pos_corr": true,
+  "n_pauses": 1,
+  "n_blocks": 1,
+  "gyro_bias_dps": 0.0,
+  "gyro_rejected": 0,
+  "wheel_ctrl": "PID",
+  "wheel_gains": {
+    "kp": 0.3,
+    "ki": 4.0,
+    "kd": 0.0,
+    "ff": true
+  },
+  "label": "square P",
+  "settings": {
+    "s_curve": 1.0,
+    "heading_source": "fused",
+    "ff_lookahead": 0.1,
+    "k_rot": 1.0,
+    "k_lin": 1.06,
+    "acc_max": 1.0,
+    "alpha_max": 6.0,
+    "start_pwm": 35.0,
+    "i_max": 120.0,
+    "rest_before_s": 1.5,
+    "ff_offset": [
+      12.5,
+      10.8,
+      1.9
+    ],
+    "ff_k": [
+      2.399,
+      2.318,
+      2.058
+    ]
+  },
+  "result": "completada",
+  "real": true,
+  "date": "2026-12-02T03:34:36"
+}

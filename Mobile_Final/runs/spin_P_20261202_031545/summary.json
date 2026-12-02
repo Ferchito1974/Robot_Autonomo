@@ -1,0 +1,73 @@
+{
+  "duration_s": 3.726,
+  "wheel1_err_rms_rpm": 30.393151883735136,
+  "wheel2_err_rms_rpm": 29.93056755409232,
+  "wheel3_err_rms_rpm": 31.629104986580852,
+  "pwm_saturated_pct": 0.0,
+  "e_th_rms_deg": 21.277892432933456,
+  "e_th_max_deg": 28.243726173468826,
+  "e_th_final_deg": -91.91378815115972,
+  "e_th_gyro_final_deg": -94.59822183414414,
+  "v_err_rms": 0.007955977030241878,
+  "w_err_rms": 1.4414682490465558,
+  "path_dev_rms_m": 0.0022050291881066356,
+  "path_dev_max_m": 0.0036862739766768716,
+  "final_x": 0.0004335539752139712,
+  "final_y": 0.0017268210138237626,
+  "final_x_ideal": 0.0,
+  "final_y_ideal": 0.0,
+  "final_pos_err_m": 0.0017804156433841969,
+  "final_th_deg": 271.9382283170155,
+  "final_th_ref_deg": 180.02444016585576,
+  "final_th_enc_deg": 3.4939742984027586,
+  "final_th_gyro_deg": 274.62266199999993,
+  "final_th_bno_deg": 3.879999999999967,
+  "distance_m": 0.031072186977446677,
+  "run_id": "spin_P_20261202_031545",
+  "kind": "spin",
+  "params": {
+    "w": 2.0,
+    "turns": 0.5
+  },
+  "head": "P",
+  "head_gains": {
+    "kp": 3.0,
+    "ki": 0.0,
+    "kd": 0.0
+  },
+  "head_ff": true,
+  "dist": false,
+  "wheel_ctrl": "PID",
+  "wheel_gains": {
+    "kp": 0.3,
+    "ki": 4.0,
+    "kd": 0.0,
+    "ff": true
+  },
+  "label": "spin P",
+  "settings": {
+    "s_curve": 1.0,
+    "heading_source": "fused",
+    "ff_lookahead": 0.1,
+    "k_rot": 1.0,
+    "k_lin": 1.06,
+    "acc_max": 0.8,
+    "alpha_max": 6.0,
+    "start_pwm": 35.0,
+    "i_max": 120.0,
+    "rest_before_s": 1.5,
+    "ff_offset": [
+      9.1,
+      13.3,
+      5.1
+    ],
+    "ff_k": [
+      2.232,
+      2.431,
+      2.198
+    ]
+  },
+  "result": "completada",
+  "real": true,
+  "date": "2026-12-02T03:15:51"
+}

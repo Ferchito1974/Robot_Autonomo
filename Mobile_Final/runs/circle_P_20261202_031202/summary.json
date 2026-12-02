@@ -1,0 +1,74 @@
+{
+  "duration_s": 10.579,
+  "wheel1_err_rms_rpm": 20.15005656937205,
+  "wheel2_err_rms_rpm": 14.879361181836254,
+  "wheel3_err_rms_rpm": 17.025463147627907,
+  "pwm_saturated_pct": 0.0,
+  "e_th_rms_deg": 1.3185681041372188,
+  "e_th_max_deg": 3.214267156113207,
+  "e_th_final_deg": -0.08973558075232865,
+  "e_th_gyro_final_deg": -0.231091293786156,
+  "v_err_rms": 0.02004597531910041,
+  "w_err_rms": 0.33583714148309185,
+  "path_dev_rms_m": 0.009360728176631913,
+  "path_dev_max_m": 0.018044646849131953,
+  "final_x": -0.0012796095024885095,
+  "final_y": -0.005886233584836711,
+  "final_x_ideal": 5.707444727940362e-05,
+  "final_y_ideal": -1.1031152419256687e-07,
+  "final_pos_err_m": 0.006035989659550323,
+  "final_th_deg": 360.098004286966,
+  "final_th_ref_deg": 360.00826870621364,
+  "final_th_enc_deg": 345.9624330010066,
+  "final_th_gyro_deg": 360.2393599999998,
+  "final_th_bno_deg": 357.28999999999985,
+  "distance_m": 2.5283952232167666,
+  "run_id": "circle_P_20261202_031202",
+  "kind": "circle",
+  "params": {
+    "v": 0.3,
+    "radius": 0.4,
+    "turns": 1.0
+  },
+  "head": "P",
+  "head_gains": {
+    "kp": 3.0,
+    "ki": 0.0,
+    "kd": 0.0
+  },
+  "head_ff": true,
+  "dist": false,
+  "wheel_ctrl": "PID",
+  "wheel_gains": {
+    "kp": 0.3,
+    "ki": 4.0,
+    "kd": 0.0,
+    "ff": true
+  },
+  "label": "circle P",
+  "settings": {
+    "s_curve": 1.0,
+    "heading_source": "fused",
+    "ff_lookahead": 0.1,
+    "k_rot": 1.0,
+    "k_lin": 1.06,
+    "acc_max": 0.8,
+    "alpha_max": 6.0,
+    "start_pwm": 35.0,
+    "i_max": 120.0,
+    "rest_before_s": 1.5,
+    "ff_offset": [
+      9.1,
+      13.3,
+      5.1
+    ],
+    "ff_k": [
+      2.232,
+      2.431,
+      2.198
+    ]
+  },
+  "result": "completada",
+  "real": true,
+  "date": "2026-12-02T03:12:14"
+}

@@ -1,0 +1,1 @@
+t,v_ref,w_ref,w_cmd,w_corr,w_dist,e_th,th_ref,hp,hi,hd,v,v_lat,w,w_kf,w_enc,w_gyro,x,y,th,th_kf,th_enc,th_gyro,th_bno,x_ideal,y_ideal,ref1,ref2,ref3,rpm1,rpm2,rpm3,u1,u2,u3,pwm1,pwm2,pwm3,gyro_ok,w_bno,gz_raw,gyro_age

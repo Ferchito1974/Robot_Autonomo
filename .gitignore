@@ -13,3 +13,6 @@ app.pid
 # Virtual robot settings and calibration log
 **/demo_settings.json
 **/demo_calibration_log.json
+
+# Task statements from the professor (not ours to publish)
+Mobile_Final/AMR_FT_U3.pdf

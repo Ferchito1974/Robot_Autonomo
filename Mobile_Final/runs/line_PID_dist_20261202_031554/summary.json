@@ -1,0 +1,73 @@
+{
+  "duration_s": 5.529,
+  "wheel1_err_rms_rpm": 30.335027839693538,
+  "wheel2_err_rms_rpm": 28.653157901629918,
+  "wheel3_err_rms_rpm": 30.098248507413018,
+  "pwm_saturated_pct": 0.0,
+  "e_th_rms_deg": 6.423641022042232,
+  "e_th_max_deg": 24.709737141629073,
+  "e_th_final_deg": 2.885587683563722,
+  "e_th_gyro_final_deg": 2.9002159999999866,
+  "v_err_rms": 0.032514377704389134,
+  "w_err_rms": 0.8951465040624454,
+  "path_dev_rms_m": 0.024730207973638885,
+  "path_dev_max_m": 0.04855614634651239,
+  "final_x": 0.9906577468049006,
+  "final_y": 0.016082131706365653,
+  "final_x_ideal": 1.0000689683364725,
+  "final_y_ideal": 0.0,
+  "final_pos_err_m": 0.01863346588633511,
+  "final_th_deg": -2.8855876835637275,
+  "final_th_ref_deg": 0.0,
+  "final_th_enc_deg": -1.4227561424607607,
+  "final_th_gyro_deg": -2.900215999999995,
+  "final_th_bno_deg": 3.150000000000091,
+  "distance_m": 1.0082140812757256,
+  "run_id": "line_PID_dist_20261202_031554",
+  "kind": "line",
+  "params": {
+    "v": 0.3,
+    "distance": 1.0
+  },
+  "head": "PID",
+  "head_gains": {
+    "kp": 3.0,
+    "ki": 2.0,
+    "kd": 0.2
+  },
+  "head_ff": true,
+  "dist": true,
+  "wheel_ctrl": "PID",
+  "wheel_gains": {
+    "kp": 0.3,
+    "ki": 4.0,
+    "kd": 0.0,
+    "ff": true
+  },
+  "label": "line PID",
+  "settings": {
+    "s_curve": 1.0,
+    "heading_source": "fused",
+    "ff_lookahead": 0.1,
+    "k_rot": 1.0,
+    "k_lin": 1.06,
+    "acc_max": 0.8,
+    "alpha_max": 6.0,
+    "start_pwm": 35.0,
+    "i_max": 120.0,
+    "rest_before_s": 1.5,
+    "ff_offset": [
+      9.1,
+      13.3,
+      5.1
+    ],
+    "ff_k": [
+      2.232,
+      2.431,
+      2.198
+    ]
+  },
+  "result": "completada",
+  "real": true,
+  "date": "2026-12-02T03:16:01"
+}

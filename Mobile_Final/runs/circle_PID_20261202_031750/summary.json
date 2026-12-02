@@ -1,0 +1,52 @@
+{
+  "run_id": "circle_PID_20261202_031750",
+  "kind": "circle",
+  "params": {
+    "v": 0.3,
+    "radius": 0.4,
+    "turns": 1.0
+  },
+  "head": "PID",
+  "head_gains": {
+    "kp": 3.0,
+    "ki": 2.0,
+    "kd": 0.2
+  },
+  "head_ff": false,
+  "dist": false,
+  "gyro_bias_dps": null,
+  "gyro_rejected": null,
+  "wheel_ctrl": "PID",
+  "wheel_gains": {
+    "kp": 0.3,
+    "ki": 4.0,
+    "kd": 0.0,
+    "ff": true
+  },
+  "label": "circle PID",
+  "settings": {
+    "s_curve": 1.0,
+    "heading_source": "fused",
+    "ff_lookahead": 0.1,
+    "k_rot": 1.0,
+    "k_lin": 1.06,
+    "acc_max": 0.8,
+    "alpha_max": 6.0,
+    "start_pwm": 35.0,
+    "i_max": 120.0,
+    "rest_before_s": 1.5,
+    "ff_offset": [
+      9.1,
+      13.3,
+      5.1
+    ],
+    "ff_k": [
+      2.232,
+      2.431,
+      2.198
+    ]
+  },
+  "result": "ABORTADA: giroscopio inconsistente en reposo (media -70.9 deg/s, desv. 63.4)",
+  "real": true,
+  "date": "2026-12-02T03:17:52"
+}

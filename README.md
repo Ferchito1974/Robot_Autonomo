@@ -6,6 +6,7 @@ Universidad Politécnica de Yucatán, Ingeniería en Robótica Computacional.
 
 | Carpeta | Proyecto | Estado |
 |---|---|---|
-| [`tarea_velocidad_u3/`](tarea_velocidad_u3/) | AMR Assessment 1 Unit 3: control de velocidad de rueda P/PID y trayectorias omni (recta, círculo, cuadrado) | Activo |
+| [`Mobile_Final/`](Mobile_Final/) | AMR Final Test Unit 3: control de orientación P/PID, seguimiento de trayectorias (diferencial y omni) y recuperación | Activo |
+| [`tarea_velocidad_u3/`](tarea_velocidad_u3/) | AMR Assessment 1 Unit 3: control de velocidad de rueda P/PID y trayectorias omni (recta, círculo, cuadrado) | Entregado |
 
 Cada carpeta tiene su propio README con cómo correrla.

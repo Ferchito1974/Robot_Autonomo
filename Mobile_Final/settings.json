@@ -1,0 +1,22 @@
+{
+  "s_curve": 1.0,
+  "heading_source": "fused",
+  "ff_lookahead": 0.1,
+  "k_rot": 1.0,
+  "k_lin": 1.06,
+  "acc_max": 0.8,
+  "alpha_max": 6.0,
+  "start_pwm": 35.0,
+  "i_max": 120.0,
+  "rest_before_s": 1.5,
+  "ff_offset": [
+    12.5,
+    10.8,
+    1.9
+  ],
+  "ff_k": [
+    2.399,
+    2.318,
+    2.058
+  ]
+}
