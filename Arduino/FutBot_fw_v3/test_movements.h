@@ -1,0 +1,58 @@
+#pragma once
+#include "motor_controller.h"
+#include "kinematics.h"
+#include "imu.h"
+#include "distance_sensor.h"
+
+// ═══════════════════════════════════════════════════════════
+//  test_movements.h
+//  Ported from working N20 codebase.
+//  Rotations are open-loop by time — BNO085 will replace this.
+// ═══════════════════════════════════════════════════════════
+
+class TestMovements {
+public:
+    TestMovements(MotorController* motors);
+
+    void processCommand(char cmd);
+
+    // Velocity protocol: called from loop() when '<' is detected
+    // Parses "<vx,vy,omega>\n" and applies continuous velocity
+    void parseVelocityCmd(const char* buf);
+
+    // Set velocity directly (used by parser and future vision code)
+    void setVelocity(float vx, float vy, float omega);
+
+    // Call in loop() — runs PID continuously while in velocity mode
+    void updateVelocityMode();
+
+    // Call in loop() — stops motors if no velocity cmd received recently
+    void checkTimeout();
+
+    // v3: true while continuous velocity commands are active (robot may move)
+    bool isVelocityMode() { return _velocityMode; }
+
+    void moveForward();
+    void moveBackward();
+    void moveLeft();
+    void moveRight();
+    void moveDiagonalFL();
+    void moveDiagonalFR();
+
+    void rotateTime(int angle_deg, bool clockwise);
+    void spinContinuous(bool clockwise);
+    void calibrateRotation();
+    void moveDistance(float cm, bool forward);
+
+    void printStatus();
+    void printSensorStatus();   // IMU yaw/pitch/roll + ToF distance
+    void stop();
+
+private:
+    MotorController* _motors;
+    uint32_t _lastVelocityCmd;  // Timestamp of last velocity command
+    bool _velocityMode;          // True when receiving continuous velocity cmds
+
+    void _move(float vx, float vy, float omega, uint32_t duration_ms);
+    void _applyVelocity(float vx, float vy, float omega);
+};

@@ -16,3 +16,12 @@ app.pid
 
 # Task statements from the professor (not ours to publish)
 Mobile_Final/AMR_FT_U3.pdf
+
+# Arduino: only the firmware versions in use and the README (no third-party libraries, build dirs,
+# reference copies or broken/old sketches)
+Arduino/*
+!Arduino/README.md
+!Arduino/FutBot_fw_v2/
+!Arduino/FutBot_fw_v3/
+!Arduino/FutBot_fw_v4/
+!Arduino/FutBot_fw_v5/
